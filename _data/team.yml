@@ -51,9 +51,20 @@ current:
   # TODO: add email, links and bio; set photo: to e.g. /assets/images/team/umberto.jpg
   photo:
 - name: Emanuele Milocco
-  role: Postdoctoral researcher
-  # TODO: add email, links and bio; set photo: to e.g. /assets/images/team/emanuele.jpg
-  photo:
+  role: Incoming postdoctoral researcher
+  # TODO: add KTH email when he has one
+  links:
+  - label: Google Scholar
+    url: https://scholar.google.com/citations?user=qpDlW8gAAAAJ
+  - label: ORCID
+    url: https://orcid.org/0009-0009-0285-1427
+  bio: I am originally from Udine, Italy, and have a background in mechanical engineering. I pursued my
+    PhD in a joint doctoral programme between TU Wien and the University of Udine under the supervision
+    of Prof. Alfredo Soldati. During my PhD, I used direct numerical simulations to investigate turbulent
+    drag reduction arising from the interplay between complex fluid rheology, deformable interfaces and
+    turbulence. At KTH, my research will focus on non-Newtonian interfaces, with a particular interest in
+    biofilm dynamics and liquid-infused surfaces (LIS).
+  photo: /assets/images/team/emanuele-milocco.jpg
 - name: Parvathy Kunchi Kannan
   role: Phd Student (main advisor Outi Tammisola)
   email: pakk@kth.se
@@ -96,7 +107,7 @@ current:
   # TODO: add email, links and bio; set photo: to e.g. /assets/images/team/johan.jpg
   photo:
 - name: Davide Reviglio
-  role: PhD student
+  role: Incoming PhD student
   email: revigliodavide@gmail.com
   links:
   - label: LinkedIn
