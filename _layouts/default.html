@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% seo %}
+  {% feed_meta %}
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="site-title" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+      <nav class="site-nav" aria-label="Main">
+        <ul>
+          {%- for item in site.data.navigation %}
+          {%- assign current = false %}
+          {%- if item.url == '/' and page.url == '/' %}{% assign current = true %}
+          {%- elsif item.url != '/' and page.url == item.url %}{% assign current = true %}
+          {%- elsif item.url == '/news/' and page.layout == 'post' %}{% assign current = true %}
+          {%- endif %}
+          <li><a href="{{ item.url | relative_url }}"{% if current %} aria-current="page"{% endif %}>{{ item.title }}</a></li>
+          {%- endfor %}
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <div class="wrap layout">
+    <main id="main">
+      {{ content }}
+    </main>
+    {% include sidebar.html %}
+  </div>
+
+  {% include funders.html %}
+
+  <footer class="site-footer">
+    <div class="wrap">
+      &copy; {{ 'now' | date: '%Y' }} {{ site.title }} &middot; KTH Royal Institute of Technology, Stockholm
+    </div>
+  </footer>
+</body>
+</html>

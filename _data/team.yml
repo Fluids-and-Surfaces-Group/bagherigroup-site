@@ -1,0 +1,205 @@
+current:
+- name: Shervin Bagheri
+  role: Professor
+  details: 'ERC Consolidator recipient (2022)\
+
+    WISE Faculty (2022) \
+
+    Wallenberg Academy Fellow (2017) \
+
+    SSF Future Research Leader (2017)\
+
+    Coordinator of [INTERFACE](https://www.interface.proj.kth.se/)'
+  email: shervinb@kth.se
+  links:
+  - label: Google Scholar
+    url: https://scholar.google.com/citations?user=ZVpfgOYAAAAJ&hl=en
+  bio: 'I was born in 1979 in Iran and moved to Lund, Sweden at the age of 8. I graduated in engineering
+    physics at Uppsala University in 2006 and received a PhD in fluid mechanics at KTH 2010. I spent a
+    year as Marie Curie Fellow in Italy before receiving an assistant professor position funded by the
+    Swedish Research Council. Since 2019 I am a professor at the Department of Mechanics, KTH.
+
+
+    ###### Background
+
+
+    2019 Professor, KTH, Stockholm, Sweden\
+
+    2015 Associate Professor, KTH, Stockholm, Sweden
+
+
+    2014 Docent in Flow Control, KTH, Stockholm, Sweden
+
+
+    2012 Assistant Professor, KTH, Stockholm, Sweden
+
+
+    2011 Marie Curie Fellow (IEF), DICAT, Genoa, Italy
+
+
+    2010 PhD in Fluid Mechanics, KTH, Stockholm, Sweden
+
+
+    2006 M.S. in Engineering Physics, Uppsala Univ., Sweden'
+  photo: /assets/uploads/2018/12/potrait_cropped.jpg
+- name: Geert Brethouwer
+  role: Researcher
+  # TODO: add email, links and bio; set photo: to e.g. /assets/images/team/geert.jpg
+  photo:
+- name: Umberto Baù
+  role: Postdoctoral researcher
+  # TODO: add email, links and bio; set photo: to e.g. /assets/images/team/umberto.jpg
+  photo:
+- name: Emanuele Milocco
+  role: Postdoctoral researcher
+  # TODO: add email, links and bio; set photo: to e.g. /assets/images/team/emanuele.jpg
+  photo:
+- name: Parvathy Kunchi Kannan
+  role: Phd Student (main advisor Outi Tammisola)
+  email: pakk@kth.se
+  bio: I was born in Doha, Qatar in 1993. I graduated at Imperial College London in 2021 where I did my
+    master's studies on fluid mechanics in offshore, coastal, and built environments. Here with my Ph.D.
+    , my research interest lies in numerically modelling contact line problems specifically in the presence
+    of surfactants. We aim to understand this complex dynamics using the Phase field method.
+  photo: /assets/uploads/2025/01/PersonalPhotoParu-244x300.jpg
+- name: Zhuxuan Cui
+  details: Phd Student
+  email: zhuxuan@kth.se
+  bio: I was born in Shijiazhuang, China, in 1998. I studied theoretical and applied mechanics in University
+    of Science and Technology of China and got my bachelor’s degree in 2020. I traveled to Sweden and
+    studied in the engineering mechanics program in KTH. Afterwards, I joined the Fluids and Surfaces
+    Group and continue my study in KTH as a PhD student. I’m interested in experiments and I will work
+    on lubricant dynamics and flow transport over liquid-infused surfaces.
+  photo: /assets/uploads/2023/10/Zhuxua-scaled-e1697727683637.jpg
+- name: Julien Cerutti
+  details: Phd Student
+  email: jcerutti@kth.se
+  bio: I was born in Voghera, Italy, in 1998. I studied aeronautical engineering at Politecnico di Milano
+    obtaining a bachelor’s degree in 2019 and a master’s degree in 2023. During my studies, I focused
+    mainly on aerodynamics and computational fluid dynamics, with particular attention to turbulence.
+    In 2024 I moved to Stockholm to begin my doctoral studies at KTH within the Fluid and Surfaces group.
+    In my PhD project, I am working with numerical simulations on the influence of Liquid-Infused Surfaces
+    (LIS) in the control of transport properties.
+  photo: /assets/uploads/2024/02/cerutti.jpg
+- name: Simone Lomolino
+  details: Phd Student
+  email: lomolino@kth.se
+  bio: I was born in Esine, a small town in Italy, in 2000. During my studies at Politecnico di Milano
+    I focused on the theoretical and computational aspects of fluid dynamics. I completed my studies in
+    2025 with a master thesis on mixed Eulerian-Lagrangian statistics in turbulent flows, and in September
+    of the same year I joined the Fluids and Surfaces group as a PhD student. Here I’ll work on simulations
+    of multiphase flows involving complex fluids, a topic with wide applications in both industrial and
+    biomedical contexts.
+  photo: /assets/uploads/2025/11/Simone-285x300.png
+- name: Johan Lorenzi
+  role: PhD student
+  # TODO: add email, links and bio; set photo: to e.g. /assets/images/team/johan.jpg
+  photo:
+- name: Davide Reviglio
+  role: PhD student
+  email: revigliodavide@gmail.com
+  links:
+  - label: LinkedIn
+    url: https://www.linkedin.com/in/davidereviglio
+  bio: I was born in 1998 in Chieri, a small town near Turin, Italy. I studied Aerospace Engineering at
+    Politecnico di Torino, specialising in aerodynamics. I carried out my Master's thesis on dynamic wetting
+    in collaboration with the von Karman Institute for Fluid Dynamics (VKI) in Belgium, where I subsequently
+    pursued the Research Master programme. My research focused on the experimental investigation of the
+    effects of surface roughness on wetting failure and air entrainment. As part of the group, I will
+    experimentally investigate the two-way interaction between fluid flows and complex deformable films,
+    focusing on how this coupling influences hydrodynamic friction and transport phenomena.
+  photo: /assets/images/team/davide-reviglio.jpg
+alumni:
+- name: Wenhai Lei
+  role: Postdoctoral researcher
+  now: Now postdoc at the University of Manchester
+  photo: /assets/uploads/2023/10/Wenhai-Lei.jpg
+- name: Théo Lenavetier
+  role: Postdoctoral researcher
+  now: Now Maître de conférences in Lyon
+  photo: /assets/uploads/2024/08/theo-lenavetier-300x300.jpg
+- name: Diego Diaz
+  role: Postdoctoral researcher
+  now: Now postdoc at OIST (Okinawa Institute of Science and Technology)
+  photo: /assets/uploads/2025/01/diego-200x300.jpg
+- name: Cornelius Wittig
+  role: PhD student
+  now: Now postdoc at the University of Tokyo
+  photo: /assets/uploads/2021/05/WebsiteProfile.jpg
+- name: Katherine Kokmanian
+  role: Visiting student from Princeton (2019/2020)
+  now: Now at Isar Aerospace in Germany
+  photo: /assets/uploads/2019/11/Katherine-Kokmanian.jpg
+- name: Simon Pasche
+  role: Postdoctoral researcher (2019)
+  now: Now working at Leclanché in Switzerland
+  photo: /assets/uploads/2018/09/Photo2Simon.jpg
+- name: Sudhakar Yogaraj
+  role: Marie Curie Postdoctoral researcher (2016-2018)
+  now: Now assistant professor at IIT Goa
+  photo: /assets/uploads/2017/09/sudhakar2-150x150.jpg
+- name: Aidan Rinehart
+  role: PhD student (2017-2021)
+  now: Now at Boeing in Seattle
+  photo: /assets/uploads/2017/12/Aidan-Rinehart.jpg
+- name: Uģis Lācis
+  role: PhD student and Researcher (2012-2021)
+  now: Now at EQUA Simulation AB
+  photo: /assets/uploads/2018/12/KTH-mekanik_77A8490_mycrop1.jpg
+- name: Romain Vallon
+  role: Postdoctoral student
+  now: Now at Postdoc in Lyon
+  photo: /assets/uploads/2023/02/IMG_20210412_135439_678.jpg
+- name: Willy Bonneuil
+  role: Postdoctoral student (2021-2023)
+  now: Marie Curie Fellow at University of Rennes
+  photo: /assets/uploads/2022/04/Willy-scaled.jpg
+- name: Marie Couliou
+  role: Postdoctoral researcher (2016-2017)
+  now: Now research scientist at Onera
+  photo: /assets/uploads/2018/05/marie.jpeg
+- name: Susumu Yada
+  role: Ph.D student (2017-2022) (Co-advisor)
+  now: Now at Hitachi Energy in Sweden
+  photo: /assets/uploads/2018/03/Screen-Shot-2018-03-12-at-4.19.12-PM.png
+- name: Sangseung Lee
+  now: Postdoctoral student (2020-2021)
+  photo: /assets/uploads/2021/03/Sangseung.jpg
+- name: Enrico Rinaldi
+  role: Postdoctoral researcher (2015-2016)
+  now: Now at Maxon Germany
+  photo: /assets/uploads/2018/05/Enrico_Rinaldi2.jpg
+- name: Zhaoyu Shi
+  role: Postdoctoral student (2021-2023)
+  photo: /assets/uploads/2023/01/Zhaoyu_Shi-scaled.jpg
+- name: Nicolo Fabbiane
+  role: PhD student (2012-2016) (Co-advisor)
+  now: Now research Engineer at Onera, France
+  photo: /assets/uploads/2018/05/nicolo.jpeg
+- name: Johan Sundin
+  role: PhD student (2017-2022)
+  now: Now at HydroResearch in Stockholm
+  photo: /assets/uploads/2017/11/johan.jpg
+- name: Seyed Morteza Habibi Khorasani
+  role: Phd Student  (2020-2024)
+  now: Solution Engineer Solution Engineer Volvo Group
+  photo: /assets/uploads/2019/06/2019Apr_Seyed.jpg
+- name: Sofia Saoncella
+  now: Now at silex microsystems ab
+  photo: /assets/uploads/2019/11/Sofia_profile.jpg
+- name: Nicolas Brosse
+  role: Postdoctoral researcher (2014-2015)
+  now: Now at El technologies in Grenoble
+  photo: /assets/uploads/2018/05/Nicolas_Brosse2.jpg
+- name: Reza Dadfar
+  role: Phd Student  (2010-2014) (co-advisor)
+  now: Now at AFRY, Stockholm
+  photo: /assets/uploads/2018/05/reza.jpeg
+- name: Michele Pellegrino
+  role: PhD Student (Main advisor Prof Berk Hess)
+  now: Postdoc Politecnico di Torino
+  photo: /assets/uploads/2020/08/profile.jpg
+- name: Agastya Hemen Parikh
+  role: Master Student
+  now: Now PhD student in Germany
+  photo: /assets/uploads/2019/11/Parikh.jpg

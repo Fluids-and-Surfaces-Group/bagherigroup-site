@@ -1,0 +1,31 @@
+<aside class="sidebar" aria-label="Highlights">
+  <section class="latest-pubs">
+    <h2>Latest publication</h2>
+    {% bibliography --max 1 --query @article --template bib_short --group_by none %}
+    <p><a href="{{ '/papers/' | relative_url }}">All publications &rarr;</a></p>
+  </section>
+  <section>
+    <p class="box-label"><img src="{{ '/assets/uploads/2023/03/LOGO_ERC-e1709236404593-300x300.jpeg' | relative_url }}" alt="" class="box-logo">European Research Council</p>
+    <h2>LUBFLOW</h2>
+    <p>Lubricant-infused surfaces can reduce drag and resist fouling. This ERC Consolidator
+    project explores how they behave in realistic flows with turbulence, surfactants and bacteria.</p>
+    <p><a href="{{ '/research/#interfacial-phenomena' | relative_url }}">More &rarr;</a></p>
+  </section>
+
+  <section>
+    <p class="box-label"><img src="{{ '/assets/uploads/2018/05/VRlogo.jpeg' | relative_url }}" alt="" class="box-logo">Swedish Research Council</p>
+    <h2>Biofilms in flow</h2>
+    <p>Bacterial biofilms grow wherever water flows, from pipes to medical devices. We study how
+    flow shapes their growth and structure, combining experiments with models of soft, growing materials.</p>
+    <p><a href="{{ '/research/#complex-films' | relative_url }}">More &rarr;</a></p>
+  </section>
+
+  <section>
+    <p class="box-label"><img src="{{ '/assets/images/funders/digital-futures.png' | relative_url }}" alt="" class="box-logo wide">Digital Futures &amp; Hitachi</p>
+    <h2>Streaming electrification</h2>
+    <p>Insulating liquids become electrically charged when they flow past surfaces, a key concern
+    in power transformers. We use simulations to understand how turbulence carries this charge.</p>
+    <p><a href="{{ '/research/#turbulence' | relative_url }}">More &rarr;</a></p>
+  </section>
+
+</aside>

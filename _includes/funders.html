@@ -1,0 +1,10 @@
+<section class="funders-row" aria-labelledby="funders-heading">
+  <div class="wrap">
+    <h2 id="funders-heading">Our research is funded by</h2>
+    <ul class="funders">
+      {%- for f in site.data.funders.current %}
+      <li><a href="{{ f.url }}"><img src="{{ f.logo | relative_url }}" alt="{{ f.name }}" loading="lazy"></a></li>
+      {%- endfor %}
+    </ul>
+  </div>
+</section>

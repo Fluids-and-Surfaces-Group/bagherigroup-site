@@ -1,0 +1,42 @@
+---
+layout: page
+title: Research
+permalink: /research/
+redirect_from:
+  - /lubflow/
+---
+{%- comment -%} The texts are in _data/research.yml (shared with the homepage cards). {%- endcomment -%}
+<p class="lead">We study how flowing fluids interact with complex surfaces, films and interfaces,
+combining experiments, numerical simulations and theory. Our research is organised in four themes.</p>
+
+<p class="jump">
+{%- for r in site.data.research %}<a href="#{{ r.id }}">{{ r.title }}</a> &middot; {% endfor %}<a href="#software">Open-source software</a>
+</p>
+
+{% for r in site.data.research %}
+<section class="theme" id="{{ r.id }}">
+  <h2>{{ r.title }}</h2>
+  {%- if r.image %}
+  <figure><img src="{{ r.image | relative_url }}" alt="{{ r.image_alt }}" loading="lazy"><figcaption>{{ r.caption }}</figcaption></figure>
+  {%- endif %}
+  {{ r.text | markdownify }}
+</section>
+{% endfor %}
+
+<section class="theme" id="software">
+  <h2>Open-source software</h2>
+  <p>We share the codes behind our papers where we can. Our current code is on GitHub under
+  <a href="https://github.com/Fluids-and-Surfaces-Group">Fluids-and-Surfaces-Group</a>; if you use it, please cite the paper listed with it.</p>
+  <ul>
+    <li><a href="https://github.com/Fluids-Surfaces-Group/softOCT">softOCT</a> – Python package for processing optical coherence tomography (OCT) data, with tutorials.
+      Cite: Amini et al., <em>Soft Matter</em> 21, 3425–3442 (2025), <a href="https://doi.org/10.1039/d4sm01537a">doi:10.1039/d4sm01537a</a>.</li>
+    <li><a href="https://github.com/Fluids-and-Surfaces-Group/biofilm_oct-processing">biofilm_oct-processing</a> – tools for computing biofilm parameters from OCT measurements.
+      Cite: Wittig et al., <em>npj Biofilms and Microbiomes</em> 11, 17 (2025), <a href="https://doi.org/10.1038/s41522-024-00633-2">doi:10.1038/s41522-024-00633-2</a>.</li>
+    <li><a href="https://github.com/UgisL/flowMSE">flowMSE</a> – FreeFem++ scripts for effective boundary conditions at the interface between a porous medium and a free flow (LGPLv3).</li>
+    <li>Earlier MATLAB codes for flow-control model problems:
+      <a href="https://www.mech.kth.se/~shervin/codes/review_matlab_code.tar">Ginzburg–Landau equation</a> (stability analysis and control design) and
+      <a href="https://www.mech.kth.se/~shervin/codes/ks_matlab_code.tar">Kuramoto–Sivashinsky equation</a> (active control, by Nicolò Fabbiane).</li>
+  </ul>
+</section>
+
+<p>See also our <a href="{{ '/papers/' | relative_url }}">publications</a>.</p>

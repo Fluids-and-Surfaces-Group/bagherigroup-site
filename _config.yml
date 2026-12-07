@@ -1,0 +1,43 @@
+title: Fluids and Surfaces Group
+description: "Fluids and Surfaces Group, KTH"
+url: "https://www.bagherigroup.com"
+baseurl: ""               # set automatically by the deploy workflow when needed
+
+include:
+  - _pages                # Jekyll ignores _-prefixed folders unless listed here
+
+exclude:
+  - tools/
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - vendor/
+  - .bundle/
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-redirect-from
+  - jekyll/scholar
+
+scholar:
+  source: ./_bibliography
+  bibliography: papers.bib
+  bibliography_template: bib
+  sort_by: year
+  order: descending
+  group_by: year
+  group_order: descending
+  bibliography_group_tag: h2
+  bibliography_list_tag: ul
+  bibliography_item_tag: li
+
+# New news posts: URL /news/YEAR/file-name/ and the post layout, without having to set them.
+# (Migrated posts keep their old /uncategorized/... URLs via their own permalink.)
+permalink: /news/:year/:title/
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post }
+  - scope: { path: "_pages" }
+    values: { layout: page }

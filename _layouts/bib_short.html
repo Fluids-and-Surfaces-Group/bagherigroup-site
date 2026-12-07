@@ -1,0 +1,2 @@
+<a href="{% if entry.doi %}https://doi.org/{{ entry.doi }}{% else %}{{ entry.url }}{% endif %}">{{ entry.title }}</a>
+<span class="pub-meta">{{ entry.journal | default: entry.howpublished }}, {{ entry.year }}</span>

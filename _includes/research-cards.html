@@ -1,0 +1,11 @@
+<section class="research-cards" aria-labelledby="research-heading">
+  <h2 id="research-heading">Our research</h2>
+  <ul>
+    {%- for r in site.data.research %}
+    <li>
+      <h3><a href="{{ '/research/' | relative_url }}#{{ r.id }}">{{ r.title }}</a></h3>
+      <p>{{ r.summary }}</p>
+    </li>
+    {%- endfor %}
+  </ul>
+</section>

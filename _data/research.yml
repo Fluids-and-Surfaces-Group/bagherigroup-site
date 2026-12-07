@@ -1,0 +1,80 @@
+# Research themes. Shown in full on /research/ and as cards (title + summary) on the homepage.
+# Keep the text general so it stays valid for years; put news and specific projects under News.
+# text: Markdown, three short paragraphs (what, how, why). image is optional.
+
+- id: complex-films
+  title: Complex films
+  summary: How porous, elastic and plastic films – including bacterial biofilms – interact with the flows above them.
+  image: /assets/images/research/biofilm-experiment.jpg
+  image_alt: Biofilm growing on a surface in a flow channel, seen from above
+  caption: Biofilm growing under flow.
+  text: |
+    We study how porous, elastic and plastic coatings interact with the flows above them.
+    Many of these films are biological, such as bacterial biofilms, whose structure – cells
+    embedded in a matrix of extracellular polymeric substances (EPS) – is particularly
+    complex. We are also interested in how films grow on non-smooth surfaces: rough,
+    lubricated or functionalised.
+
+    We describe complex films with continuum-mechanical models and use them to predict their
+    morphology and how they evolve in space and time. We combine experiments, direct
+    numerical simulations and simplified models; combining them is often necessary, because
+    many biological processes cannot be captured by a model alone.
+
+    A mechanistic understanding of films in flows is central to industry (fouling, water
+    management, cleaning), medical devices and food processing. Better understanding and
+    models enable more efficient, safer and new ways of controlling how films grow and how
+    they are removed.
+
+- id: interfacial-phenomena
+  title: Interfacial phenomena
+  summary: Surfactants, bubbles, droplets and mass transport across fluid–fluid interfaces, often in flowing liquids.
+  image: /assets/images/research/liquid-infused-surface-experiment.jpg
+  image_alt: Experiment of flow over a liquid-infused surface
+  caption: Flow over a liquid-infused surface.
+  text: |
+    We study surfactants, the evolution of gas bubbles, droplets and mass transport, often
+    under non-equilibrium conditions such as in flowing liquids. We want to understand how
+    lubricated surfaces, such as liquid-infused surfaces, can be used to control transport
+    phenomena in submerged flows, and to characterise mass transport across fluid–fluid
+    interfaces.
+
+    We combine experiments, numerical simulations and theory to build models of these
+    phenomena.
+
+    Models and a deeper understanding of interfacial phenomena are fundamental for
+    electrochemical applications (electrolysis, fuel cells), for chemical engineering
+    (CO₂ capture) and for industry (anti-fouling surfaces, control of heat transfer and drag).
+
+- id: turbulence
+  title: Turbulence and complex flows
+  summary: How turbulence interacts with rough, porous and elastic surfaces, and how it drives mixing and electrification.
+  image: /assets/images/research/porous-lattice-dns.jpg
+  image_alt: Simulation of turbulent flow over a porous lattice
+  caption: Simulation of turbulent flow over a porous lattice.
+  text: |
+    We investigate how turbulence – canonical, well-understood turbulence, for example in a
+    channel flow – interacts with complex surfaces such as rough, porous and elastic walls.
+    We are particularly interested in how these surfaces change mixing and the transfer of
+    momentum, and how such interactions can be exploited. We also study how turbulence
+    enhances mixing and electrification, for example in streaming electrification.
+
+    Our studies are mainly numerical: direct numerical simulations that resolve all scales
+    of the flow, using advanced research codes developed by the community.
+
+    These studies are directly relevant to industry, for example power transformers, and to
+    aerodynamics.
+
+- id: data-driven
+  title: Data-driven methods
+  summary: Methods that reduce data in size and complexity, and link experiments with physical models.
+  text: |
+    We develop methods that systematically reduce data, both in size and in physical
+    complexity, to better understand complex systems. These include projection methods,
+    for example onto a modal basis, and latent-space descriptions.
+
+    We also develop data-assimilation methods, which link our experiments with physical
+    models to better understand and predict complex systems. Bayesian inference and
+    probabilistic machine-learning tools are central in this work.
+
+    These methods let us extract physical insight from large experimental and simulation
+    data sets, and make predictions together with an estimate of their uncertainty.

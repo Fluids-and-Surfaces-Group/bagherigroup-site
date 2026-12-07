@@ -1,0 +1,35 @@
+# current: shown in the sidebar on every page (including the homepage)
+# previous: shown at the bottom of the Team page under "Previous funders"
+current:
+- name: European Research Council (ERC)
+  logo: /assets/uploads/2023/03/LOGO_ERC-e1709236404593-300x300.jpeg
+  url: https://erc.europa.eu/
+- name: Swedish Research Council (VR)
+  logo: /assets/uploads/2018/05/VRlogo.jpeg
+  url: https://www.vr.se/english.html
+- name: Digital Futures
+  logo: /assets/images/funders/digital-futures.png
+  url: https://www.digitalfutures.kth.se/
+- name: Hitachi
+  logo: /assets/images/funders/hitachi.png
+  url: https://www.hitachi.com/
+- name: KTH Royal Institute of Technology
+  logo: /assets/images/funders/kth.png
+  url: https://www.kth.se/en
+- name: National Academic Infrastructure for Supercomputing in Sweden (NAISS)
+  logo: /assets/images/funders/naiss.jpg
+  url: https://www.naiss.se/
+
+previous:
+- name: Swedish Foundation for Strategic Research (SSF)
+  logo: /assets/uploads/2018/05/SSFlogo.jpeg
+  url: https://strategiska.se/en/
+- name: Knut and Alice Wallenberg Foundation (KAW)
+  logo: /assets/uploads/2018/05/KAWlogo-300x154.png
+  url: https://kaw.wallenberg.org/en
+- name: Swedish Energy Agency (Energimyndigheten)
+  logo: /assets/uploads/2024/02/energimyndigheten_engelsklogo_rgb.webp
+  url: https://www.energimyndigheten.se/en/
+- name: Wallenberg Initiative Materials Science for Sustainability (WISE)
+  logo: /assets/uploads/2024/02/Wise_logotyp-300x110.png
+  url: https://wise-materials.org/

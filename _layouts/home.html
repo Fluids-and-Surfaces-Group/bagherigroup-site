@@ -1,0 +1,42 @@
+---
+layout: default
+---
+<div class="carousel" aria-roledescription="carousel" aria-label="Research highlights">
+  <div class="slides" tabindex="0">
+    {%- for slide in site.data.carousel %}
+    <figure class="slide" aria-roledescription="slide" aria-label="{{ forloop.index }} of {{ forloop.length }}">
+      <img src="{{ slide.image | relative_url }}" alt="{{ slide.caption | default: '' }}"{% unless forloop.first %} loading="lazy"{% endunless %}>
+      {%- if slide.caption %}<figcaption>{{ slide.caption }}</figcaption>{% endif %}
+    </figure>
+    {%- endfor %}
+  </div>
+  <button class="prev" type="button" aria-label="Previous slide">&#8249;</button>
+  <button class="next" type="button" aria-label="Next slide">&#8250;</button>
+</div>
+
+<article class="page home">
+  {{ content }}
+</article>
+
+{% include research-cards.html %}
+
+<script>
+(() => {
+  const box = document.querySelector('.carousel .slides');
+  if (!box) return;
+  const step = dir => {
+    const w = box.clientWidth;
+    const atEnd = box.scrollLeft + w >= box.scrollWidth - 5;
+    box.scrollTo({ left: dir > 0 && atEnd ? 0 : box.scrollLeft + dir * w, behavior: 'smooth' });
+  };
+  document.querySelector('.carousel .prev').onclick = () => step(-1);
+  document.querySelector('.carousel .next').onclick = () => step(1);
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    let paused = false;
+    const c = box.parentElement;
+    ['mouseenter', 'focusin'].forEach(e => c.addEventListener(e, () => paused = true));
+    ['mouseleave', 'focusout'].forEach(e => c.addEventListener(e, () => paused = false));
+    setInterval(() => { if (!paused && !document.hidden) step(1); }, 5000);
+  }
+})();
+</script>

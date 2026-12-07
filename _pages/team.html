@@ -1,0 +1,57 @@
+---
+layout: page
+title: Team
+permalink: /team/
+redirect_from:
+  - /team/group/
+  - /team/alumni/
+  - /team/join-us/
+---
+{%- comment -%} Edit the people in _data/team.yml {%- endcomment -%}
+<p class="jump">Jump to: <a href="#alumni">Alumni</a> &middot; <a href="#previous-funders">Previous funders</a>
+&middot; See also our <a href="{{ '/group-photos/' | relative_url }}">group photos</a></p>
+
+<h2 id="current">Current members</h2>
+<div class="people">
+  {%- for p in site.data.team.current %}
+  <section class="person">
+    <img class="photo" src="{{ p.photo | default: '/assets/images/team/placeholder.svg' | relative_url }}" alt="{{ p.name }}" loading="lazy">
+    <div>
+      <h3>{{ p.name }}</h3>
+      {%- if p.role %}<p class="role">{{ p.role }}</p>{% endif %}
+      {%- if p.details %}<div class="details">{{ p.details | markdownify }}</div>{% endif %}
+      <p class="contact">
+        {%- if p.email %}<a href="mailto:{{ p.email }}">Email</a>{% endif %}
+        {%- for l in p.links %} &middot; <a href="{{ l.url }}">{{ l.label }}</a>{% endfor %}
+      </p>
+      {%- if p.bio %}
+      <details>
+        <summary>About me</summary>
+        {{ p.bio | markdownify }}
+      </details>
+      {%- endif %}
+    </div>
+  </section>
+  {%- endfor %}
+</div>
+
+<h2 id="alumni">Alumni</h2>
+<div class="alumni">
+  {%- for p in site.data.team.alumni %}
+  <section class="person small">
+    <img class="photo" src="{{ p.photo | default: '/assets/images/team/placeholder.svg' | relative_url }}" alt="{{ p.name }}" loading="lazy">
+    <div>
+      <h3>{{ p.name }}</h3>
+      {%- if p.role %}<p class="role">{{ p.role }}</p>{% endif %}
+      {%- if p.now %}<p>{{ p.now }}</p>{% endif %}
+    </div>
+  </section>
+  {%- endfor %}
+</div>
+
+<h2 id="previous-funders">Previous funders</h2>
+<ul class="funders previous">
+  {%- for f in site.data.funders.previous %}
+  <li><a href="{{ f.url }}"><img src="{{ f.logo | relative_url }}" alt="{{ f.name }}" loading="lazy"></a></li>
+  {%- endfor %}
+</ul>

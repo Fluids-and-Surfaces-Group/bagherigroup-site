@@ -1,0 +1,14 @@
+{%- assign authors = entry.author | split: " and " -%}
+<span class="authors">{% for a in authors %}{% assign parts = a | split: ", " %}{% if parts.size > 1 %}{{ parts[1] }} {{ parts[0] }}{% else %}{{ a }}{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}</span>,
+&ldquo;{{ entry.title }}&rdquo;,
+{%- assign venue = entry.journal | default: entry.howpublished -%}
+{%- if venue %} <i>{{ venue }}</i>{% if entry.volume %} <b>{{ entry.volume }}</b>{% if entry.number %}({{ entry.number }}){% endif %}{% endif %}{% if entry.pages %}, {{ entry.pages | replace: "--", "–" }}{% endif %},{% endif %}
+{{ entry.year }}.
+{%- if entry.doi %} <a href="https://doi.org/{{ entry.doi }}">[DOI]</a>{% endif %}
+{%- if entry.url %}
+  {%- assign u = entry.url | downcase -%}
+  {%- if u contains "arxiv.org" %} <a href="{{ entry.url }}">[arXiv]</a>
+  {%- elsif u contains ".pdf" or u contains "/pdf" %} <a href="{{ entry.url }}">[pdf]</a>
+  {%- elsif entry.doi == nil %} <a href="{{ entry.url }}">[link]</a>
+  {%- endif %}
+{%- endif %}
