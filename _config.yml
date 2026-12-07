@@ -25,8 +25,8 @@ scholar:
   source: ./_bibliography
   bibliography: papers.bib
   bibliography_template: bib
-  sort_by: year
-  order: descending
+  sort_by: year, month
+  order: descending, descending
   group_by: year
   group_order: descending
   bibliography_group_tag: h2
