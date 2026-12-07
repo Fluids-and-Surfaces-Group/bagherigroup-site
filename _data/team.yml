@@ -104,8 +104,18 @@ current:
   photo: /assets/uploads/2025/11/Simone-285x300.png
 - name: Johan Lorenzi
   role: PhD student
-  # TODO: add email, links and bio; set photo: to e.g. /assets/images/team/johan.jpg
-  photo:
+  email: jlorenzi@kth.se
+  bio: I was born in Sèvres, near Paris, France, in 2002. I studied physics at Université Paris-Saclay,
+    where I obtained a bachelor's degree in 2023 and completed a first-year master's in Physics and
+    Applications in 2024. I then earned an engineering degree in numerical mechanical modelling from
+    ESILV in 2026, focusing on computational fluid dynamics and numerical methods. During my studies I
+    worked on granular rheology at CNRS Laboratoire FAST, and I developed a phase-field solver for
+    droplet coalescence with surfactants during an internship at KTH. I then joined the corporate research
+    team at Dassault Systèmes, where I worked on data assimilation and digital twins, connecting numerical
+    models with experimental data. In 2026 I moved to Stockholm to join the Fluids and Surfaces group as a
+    PhD student, where I use simulations to study flow electrification in transformer oils, working
+    closely with Hitachi Energy and with experimental collaborators at Uppsala University.
+  photo: /assets/images/team/johan-lorenzi.jpg
 - name: Davide Reviglio
   role: Incoming PhD student
   email: revigliodavide@gmail.com
