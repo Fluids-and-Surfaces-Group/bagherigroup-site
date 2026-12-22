@@ -67,6 +67,8 @@
 - id: data-driven
   title: Data-driven methods
   summary: Methods that reduce data in size and complexity, and link experiments with physical models.
+  image: /assets/images/research/data-driven.jpg
+  image_alt: Scatter plot of data points forming distinct coloured clusters in a reduced, low-dimensional space
   text: |
     We develop methods that systematically reduce data, both in size and in physical
     complexity, to better understand complex systems. These include projection methods,
