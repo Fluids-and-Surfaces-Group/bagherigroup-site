@@ -7,18 +7,22 @@ redirect_from:
 ---
 {%- comment -%} The texts are in _data/research.yml (shared with the homepage cards). {%- endcomment -%}
 <p class="lead">We study how flowing fluids interact with complex surfaces, films and interfaces,
-combining experiments, numerical simulations and theory. Our research is organised in four themes.</p>
+combining experiments, numerical simulations and theory. Our research is organised in four themes; click a picture to read more.</p>
 
-<p class="jump">
-{%- for r in site.data.research %}<a href="#{{ r.id }}">{{ r.title }}</a> &middot; {% endfor %}<a href="#software">Open-source software</a>
-</p>
+<ul class="theme-grid">
+  {%- for r in site.data.research %}
+  <li>
+    <a href="#{{ r.id }}"{% unless r.image %} class="no-image"{% endunless %}>
+      {%- if r.image %}<img src="{{ r.image | relative_url }}" alt="{{ r.image_alt }}">{% endif %}
+      <span>{{ r.title }}</span>
+    </a>
+  </li>
+  {%- endfor %}
+</ul>
 
 {% for r in site.data.research %}
 <section class="theme" id="{{ r.id }}">
   <h2>{{ r.title }}</h2>
-  {%- if r.image %}
-  <figure><img src="{{ r.image | relative_url }}" alt="{{ r.image_alt }}" loading="lazy"><figcaption>{{ r.caption }}</figcaption></figure>
-  {%- endif %}
   {{ r.text | markdownify }}
 </section>
 {% endfor %}
@@ -39,4 +43,4 @@ combining experiments, numerical simulations and theory. Our research is organis
   </ul>
 </section>
 
-<p>See also our <a href="{{ '/papers/' | relative_url }}">publications</a>.</p>
+<p>See also our <a href="{{ '/papers/' | relative_url }}">publications</a> and the <a href="#software">open-source software</a> we share.</p>
