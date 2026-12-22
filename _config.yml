@@ -1,7 +1,7 @@
 title: Fluids and Surfaces Group
 description: "Fluids and Surfaces Group, KTH"
 url: "https://www.bagherigroup.com"
-baseurl: ""               # set automatically by the deploy workflow when needed
+baseurl: ""               # the site is served at the root of www.bagherigroup.com
 
 include:
   - _pages                # Jekyll ignores _-prefixed folders unless listed here
