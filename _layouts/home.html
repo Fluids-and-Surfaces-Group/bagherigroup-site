@@ -5,7 +5,7 @@ layout: default
   <div class="slides" tabindex="0">
     {%- for slide in site.data.carousel %}
     <figure class="slide" aria-roledescription="slide" aria-label="{{ forloop.index }} of {{ forloop.length }}">
-      <img src="{{ slide.image | relative_url }}" alt="{{ slide.caption | default: '' }}"{% unless forloop.first %} loading="lazy"{% endunless %}>
+      <img src="{{ slide.image | relative_url }}" alt="{{ slide.alt | default: slide.caption | default: '' }}"{% unless forloop.first %} loading="lazy"{% endunless %}>
       {%- if slide.caption %}<figcaption>{{ slide.caption }}</figcaption>{% endif %}
     </figure>
     {%- endfor %}
