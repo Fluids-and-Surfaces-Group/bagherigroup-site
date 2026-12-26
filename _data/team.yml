@@ -40,14 +40,14 @@ current:
 
     2006 M.S. in Engineering Physics, Uppsala Univ., Sweden'
   photo: /assets/uploads/2018/12/potrait_cropped.jpg
-- name: Geert Brethouwer
-  role: Researcher
-  # TODO: add email, links and bio; set photo: to e.g. /assets/images/team/geert.jpg
-  photo:
-- name: Umberto Baù
-  role: Postdoctoral researcher
-  # TODO: add email, links and bio; set photo: to e.g. /assets/images/team/umberto.jpg
-  photo:
+#- name: Geert Brethouwer
+#  role: Researcher
+#  # TODO: add email, links and bio; set photo: to e.g. /assets/images/team/geert.jpg
+#  photo:
+#- name: Umberto Baù
+#  role: Postdoctoral researcher
+#  # TODO: add email, links and bio; set photo: to e.g. /assets/images/team/umberto.jpg
+#  photo:
 - name: Emanuele Milocco
   role: Incoming postdoctoral researcher
   # TODO: add KTH email when he has one
